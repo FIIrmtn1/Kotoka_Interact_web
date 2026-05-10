@@ -39,7 +39,7 @@ export default function SceneDeployment({ onAdvance }: Props) {
 
   return (
     <section className="scene" style={{
-      background: 'linear-gradient(180deg, #0A0B1A 0%, #100B1E 100%)',
+      background: 'linear-gradient(180deg, #0D0D1A 0%, #0F0D1C 100%)',
       padding: '1.5rem',
     }}>
       {/* Ambient koko glow */}
@@ -49,7 +49,7 @@ export default function SceneDeployment({ onAdvance }: Props) {
         left: 0,
         right: 0,
         height: '40%',
-        background: 'radial-gradient(ellipse 60% 40% at 30% 0%, rgba(139,92,246,0.12) 0%, transparent 70%)',
+        background: 'radial-gradient(ellipse 60% 40% at 30% 0%, rgba(120,104,170,0.12) 0%, transparent 70%)',
         pointerEvents: 'none',
       }} />
 
@@ -61,10 +61,10 @@ export default function SceneDeployment({ onAdvance }: Props) {
       }}>
         <div className="glass" style={{
           padding: '0.75rem 1rem',
-          borderColor: 'rgba(139,92,246,0.2)',
+          borderColor: 'rgba(120,104,170,0.2)',
         }}>
-          <p style={{ fontSize: '0.8rem', color: '#9B9BB4', lineHeight: 1.6 }}>
-            <span style={{ color: '#8B5CF6' }}>Scenario:</span>{' '}
+          <p style={{ fontSize: '0.8rem', color: '#9B94C4', lineHeight: 1.6 }}>
+            <span style={{ color: '#7868AA' }}>Scenario:</span>{' '}
             Your foreign colleague asks — in English — for a coffee recommendation.
           </p>
         </div>
@@ -90,29 +90,29 @@ export default function SceneDeployment({ onAdvance }: Props) {
             width: 36,
             height: 36,
             borderRadius: '50%',
-            background: 'linear-gradient(135deg, #8B5CF6, #6D28D9)',
+            background: 'linear-gradient(135deg, #7868AA, #5A4A8A)',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             fontSize: '0.9rem',
             flexShrink: 0,
-            boxShadow: '0 0 12px rgba(139,92,246,0.4)',
+            boxShadow: '0 0 12px rgba(120,104,170,0.4)',
             minWidth: 36,
           }}>
             ⬡
           </div>
           <div>
-            <div style={{ fontSize: '0.65rem', color: '#8B5CF6', marginBottom: '0.3rem', letterSpacing: '0.05em' }}>
+            <div style={{ fontSize: '0.65rem', color: '#7868AA', marginBottom: '0.3rem', letterSpacing: '0.05em' }}>
               KOKO
             </div>
             <div style={{
-              background: '#1E1F3A',
+              background: '#1A1830',
               borderRadius: '4px 16px 16px 16px',
               padding: '0.75rem 1rem',
               fontSize: '0.875rem',
-              color: '#F0F0F8',
+              color: '#EBE6F8',
               lineHeight: 1.6,
-              border: '1px solid rgba(139,92,246,0.2)',
+              border: '1px solid rgba(120,104,170,0.2)',
               whiteSpace: 'pre-line',
               maxWidth: 280,
             }}>
@@ -129,16 +129,16 @@ export default function SceneDeployment({ onAdvance }: Props) {
             animation: 'slide-up 0.3s ease both',
           }}>
             <div style={{
-              background: activated ? 'rgba(46,204,113,0.15)' : '#FF6B35',
-              border: activated ? '1px solid rgba(46,204,113,0.4)' : 'none',
+              background: activated ? 'rgba(26,200,216,0.15)' : '#1AC8D8',
+              border: activated ? '1px solid rgba(26,200,216,0.4)' : 'none',
               borderRadius: '16px 4px 16px 16px',
               padding: '0.75rem 1rem',
               fontSize: '0.875rem',
-              color: activated ? '#2ECC71' : '#0A0B1A',
+              color: activated ? '#1AC8D8' : '#0D0D1A',
               maxWidth: 280,
               lineHeight: 1.5,
               animation: activated ? 'word-activate 0.6s ease both' : 'none',
-              boxShadow: activated ? '0 0 20px rgba(46,204,113,0.3)' : 'none',
+              boxShadow: activated ? '0 0 20px rgba(26,200,216,0.3)' : 'none',
               transition: 'background 0.4s ease, color 0.4s ease',
               fontWeight: 600,
             }}>
@@ -155,14 +155,14 @@ export default function SceneDeployment({ onAdvance }: Props) {
             alignItems: 'center',
             animation: 'fade-in 0.3s ease both',
           }}>
-            <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, #8B5CF6, #6D28D9)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>⬡</div>
-            <div style={{ display: 'flex', gap: '4px', padding: '0.75rem 1rem', background: '#1E1F3A', borderRadius: '4px 16px 16px 16px' }}>
+            <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, #7868AA, #5A4A8A)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>⬡</div>
+            <div style={{ display: 'flex', gap: '4px', padding: '0.75rem 1rem', background: '#1A1830', borderRadius: '4px 16px 16px 16px' }}>
               {[0,1,2].map(i => (
                 <div key={i} style={{
                   width: 6,
                   height: 6,
                   borderRadius: '50%',
-                  background: '#00E5FF',
+                  background: '#1AC8D8',
                   animation: `glow-pulse 0.8s ease ${i * 0.2}s infinite`,
                 }} />
               ))}
@@ -178,20 +178,20 @@ export default function SceneDeployment({ onAdvance }: Props) {
             alignItems: 'flex-start',
             animation: 'slide-up 0.4s ease both',
           }}>
-            <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, #8B5CF6, #6D28D9)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, boxShadow: '0 0 12px rgba(139,92,246,0.4)', minWidth: 36 }}>⬡</div>
+            <div style={{ width: 36, height: 36, borderRadius: '50%', background: 'linear-gradient(135deg, #7868AA, #5A4A8A)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, boxShadow: '0 0 12px rgba(120,104,170,0.4)', minWidth: 36 }}>⬡</div>
             <div>
-              <div style={{ fontSize: '0.65rem', color: '#8B5CF6', marginBottom: '0.3rem' }}>KOKO</div>
+              <div style={{ fontSize: '0.65rem', color: '#7868AA', marginBottom: '0.3rem' }}>KOKO</div>
               <div style={{
-                background: '#1E1F3A',
+                background: '#1A1830',
                 borderRadius: '4px 16px 16px 16px',
                 padding: '0.75rem 1rem',
                 fontSize: '0.875rem',
-                color: '#F0F0F8',
+                color: '#EBE6F8',
                 lineHeight: 1.6,
-                border: '1px solid rgba(46,204,113,0.3)',
+                border: '1px solid rgba(26,200,216,0.3)',
                 maxWidth: 280,
               }}>
-                <span className="thai" style={{ color: '#2ECC71' }}>ถูกต้องมาก! ✓</span>
+                <span className="thai" style={{ color: '#1AC8D8' }}>ถูกต้องมาก! ✓</span>
                 <br />
                 You didn't just know the word.
                 <br />
@@ -216,12 +216,12 @@ export default function SceneDeployment({ onAdvance }: Props) {
           <button
             onClick={useFill}
             style={{
-              background: 'rgba(255,107,53,0.12)',
-              border: '1px solid rgba(255,107,53,0.3)',
+              background: 'rgba(26,200,216,0.12)',
+              border: '1px solid rgba(26,200,216,0.3)',
               borderRadius: 8,
               padding: '0.6rem 1rem',
               fontSize: '0.8rem',
-              color: '#FF6B35',
+              color: '#1AC8D8',
               cursor: 'pointer',
               fontFamily: 'inherit',
               textAlign: 'left',
@@ -229,8 +229,8 @@ export default function SceneDeployment({ onAdvance }: Props) {
               minHeight: 44,
             }}
           >
-            💡 <span style={{ color: '#9B9BB4' }}>I can recommend this place — </span>
-            <span style={{ color: '#FF6B35' }}>tap to fill</span>
+            💡 <span style={{ color: '#9B94C4' }}>I can recommend this place — </span>
+            <span style={{ color: '#1AC8D8' }}>tap to fill</span>
           </button>
 
           <div style={{ display: 'flex', gap: '0.5rem' }}>
@@ -242,12 +242,12 @@ export default function SceneDeployment({ onAdvance }: Props) {
               placeholder="Type your response..."
               style={{
                 flex: 1,
-                background: '#1E1F3A',
-                border: '1px solid rgba(240,240,248,0.1)',
+                background: '#1A1830',
+                border: '1px solid rgba(235,230,248,0.1)',
                 borderRadius: 8,
                 padding: '0.75rem 1rem',
                 fontSize: '0.875rem',
-                color: '#F0F0F8',
+                color: '#EBE6F8',
                 fontFamily: 'inherit',
                 outline: 'none',
                 minHeight: 44,
@@ -257,11 +257,11 @@ export default function SceneDeployment({ onAdvance }: Props) {
               onClick={handleSubmit}
               disabled={!input.trim()}
               style={{
-                background: input.trim() ? '#FF6B35' : '#1E1F3A',
+                background: input.trim() ? '#1AC8D8' : '#1A1830',
                 border: 'none',
                 borderRadius: 8,
                 padding: '0 1rem',
-                color: input.trim() ? '#0A0B1A' : '#5C5C7A',
+                color: input.trim() ? '#0D0D1A' : '#5C5878',
                 fontSize: '1.1rem',
                 cursor: input.trim() ? 'pointer' : 'default',
                 fontFamily: 'inherit',
@@ -285,7 +285,7 @@ export default function SceneDeployment({ onAdvance }: Props) {
         }}>
           <div style={{
             fontSize: '1rem',
-            color: '#2ECC71',
+            color: '#1AC8D8',
             fontWeight: 600,
             marginBottom: '0.75rem',
           }}>
@@ -295,8 +295,8 @@ export default function SceneDeployment({ onAdvance }: Props) {
             onClick={onAdvance}
             style={{
               background: 'transparent',
-              border: '1px solid rgba(240,240,248,0.15)',
-              color: '#9B9BB4',
+              border: '1px solid rgba(235,230,248,0.15)',
+              color: '#9B94C4',
               borderRadius: 999,
               padding: '0.6rem 1.5rem',
               fontSize: '0.8rem',

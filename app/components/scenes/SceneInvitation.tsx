@@ -20,7 +20,7 @@ export default function SceneInvitation({ onReplay }: Props) {
 
   return (
     <section className="scene" style={{
-      background: 'linear-gradient(180deg, #0A0B1A 0%, #06071000 50%, #0A0B1A 100%)',
+      background: 'linear-gradient(180deg, #0D0D1A 0%, #06071000 50%, #0D0D1A 100%)',
       overflow: 'hidden',
       padding: '2rem',
     }}>
@@ -33,7 +33,7 @@ export default function SceneInvitation({ onReplay }: Props) {
           width: i % 8 === 0 ? 2 : 1,
           height: i % 8 === 0 ? 2 : 1,
           borderRadius: '50%',
-          background: '#F0F0F8',
+          background: '#EBE6F8',
           opacity: 0.05 + (i % 5) * 0.04,
           animation: `glow-pulse ${2 + (i % 4)}s ease ${(i % 10) * 0.3}s infinite`,
         }} />
@@ -47,7 +47,7 @@ export default function SceneInvitation({ onReplay }: Props) {
         transform: 'translateX(-50%)',
         width: '80%',
         height: '30%',
-        background: 'radial-gradient(ellipse at center, rgba(255,107,53,0.1) 0%, transparent 70%)',
+        background: 'radial-gradient(ellipse at center, rgba(26,200,216,0.1) 0%, transparent 70%)',
         pointerEvents: 'none',
       }} />
 
@@ -68,7 +68,7 @@ export default function SceneInvitation({ onReplay }: Props) {
           transform: phase >= 1 ? 'translateY(0)' : 'translateY(20px)',
           transition: 'all 0.8s var(--ease-out-expo)',
         }}>
-          <p style={{ fontSize: '0.85rem', color: '#5C5C7A', lineHeight: 2, letterSpacing: '0.02em' }}>
+          <p style={{ fontSize: '0.85rem', color: '#5C5878', lineHeight: 2, letterSpacing: '0.02em' }}>
             You felt the freeze.<br />
             You made the Snap.<br />
             You deployed the word.
@@ -86,19 +86,19 @@ export default function SceneInvitation({ onReplay }: Props) {
             fontSize: 'clamp(3rem, 14vw, 6rem)',
             fontWeight: 700,
             letterSpacing: '-0.03em',
-            color: '#F0F0F8',
+            color: '#EBE6F8',
             lineHeight: 0.95,
           }}>
-            K<span style={{ color: '#FF6B35' }}>O</span>T<span style={{ color: '#00E5FF' }}>O</span>KA
+            K<span style={{ color: '#1AC8D8' }}>O</span>T<span style={{ color: '#1AC8D8' }}>O</span>KA
           </h1>
           <p style={{
             fontSize: '0.85rem',
-            color: '#9B9BB4',
+            color: '#9B94C4',
             marginTop: '0.75rem',
             letterSpacing: '0.04em',
           }}>
             Every word has a moment.{' '}
-            <span style={{ color: '#F0F0F8' }}>Start capturing yours.</span>
+            <span style={{ color: '#EBE6F8' }}>Start capturing yours.</span>
           </p>
         </div>
 
@@ -116,8 +116,8 @@ export default function SceneInvitation({ onReplay }: Props) {
           <a
             href="#"
             style={{
-              background: '#FF6B35',
-              color: '#0A0B1A',
+              background: '#1AC8D8',
+              color: '#0D0D1A',
               borderRadius: 999,
               padding: '1rem 2rem',
               fontSize: '1rem',
@@ -125,7 +125,7 @@ export default function SceneInvitation({ onReplay }: Props) {
               textDecoration: 'none',
               textAlign: 'center',
               display: 'block',
-              boxShadow: '0 8px 32px rgba(255,107,53,0.35)',
+              boxShadow: '0 8px 32px rgba(26,200,216,0.35)',
               transition: 'transform 0.2s ease, box-shadow 0.2s ease',
               minHeight: 44,
             }}
@@ -136,8 +136,8 @@ export default function SceneInvitation({ onReplay }: Props) {
             onClick={onReplay}
             style={{
               background: 'transparent',
-              border: '1px solid rgba(240,240,248,0.15)',
-              color: '#9B9BB4',
+              border: '1px solid rgba(235,230,248,0.15)',
+              color: '#9B94C4',
               borderRadius: 999,
               padding: '0.75rem 2rem',
               fontSize: '0.875rem',
@@ -158,13 +158,13 @@ export default function SceneInvitation({ onReplay }: Props) {
           display: 'flex',
           gap: '1rem',
           fontSize: '0.75rem',
-          color: '#5C5C7A',
+          color: '#5C5878',
         }}>
-          <button style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#FF6B35', fontFamily: 'inherit', fontSize: '0.75rem' }}>EN</button>
+          <button style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#1AC8D8', fontFamily: 'inherit', fontSize: '0.75rem' }}>EN</button>
           <span>·</span>
-          <button className="thai" style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#5C5C7A', fontFamily: 'var(--font-noto-thai)', fontSize: '0.75rem' }}>ภาษาไทย</button>
+          <button className="thai" style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#5C5878', fontFamily: 'var(--font-noto-thai)', fontSize: '0.75rem' }}>ภาษาไทย</button>
           <span>·</span>
-          <button style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#5C5C7A', fontFamily: 'inherit', fontSize: '0.75rem' }}>中文</button>
+          <button style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#5C5878', fontFamily: 'inherit', fontSize: '0.75rem' }}>中文</button>
         </div>
       </div>
 
@@ -179,7 +179,7 @@ export default function SceneInvitation({ onReplay }: Props) {
         transition: 'all 1.2s var(--ease-out-expo)',
       }}>
         <svg viewBox="0 0 100 100" preserveAspectRatio="none" style={{ width: '100%', height: 'auto', maxHeight: '35vh', display: 'block' }}>
-          <path d={bangkokSkyline} fill="#1E1F3A" />
+          <path d={bangkokSkyline} fill="#1A1830" />
         </svg>
       </div>
     </section>

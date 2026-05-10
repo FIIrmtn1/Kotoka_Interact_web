@@ -22,7 +22,7 @@ const timeConfig = {
     label: 'midday',
     gradient: 'linear-gradient(160deg, #2C1A0A 0%, #5C3A0A 100%)',
     particle: '🌤',
-    textColor: '#FFD700',
+    textColor: '#C4BAE8',
   },
   evening: {
     label: 'evening',
@@ -32,9 +32,9 @@ const timeConfig = {
   },
   night: {
     label: 'late night',
-    gradient: 'linear-gradient(160deg, #0A0B1A 0%, #12132B 100%)',
+    gradient: 'linear-gradient(160deg, #0D0D1A 0%, #13112A 100%)',
     particle: '✦',
-    textColor: '#9B9BB4',
+    textColor: '#9B94C4',
   },
 }
 
@@ -74,8 +74,8 @@ export default function SceneFlashcard({ onAdvance }: Props) {
         position: 'absolute',
         top: '5%',
         right: '5%',
-        background: 'rgba(10,11,26,0.6)',
-        border: '1px solid rgba(240,240,248,0.08)',
+        background: 'rgba(13,13,26,0.6)',
+        border: '1px solid rgba(235,230,248,0.08)',
         borderRadius: 8,
         padding: '0.4rem 0.8rem',
         fontSize: '0.75rem',
@@ -95,12 +95,12 @@ export default function SceneFlashcard({ onAdvance }: Props) {
         marginBottom: '2rem',
         animation: 'fade-in 0.6s ease both',
       }}>
-        <p style={{ color: '#9B9BB4', fontSize: '0.9rem', lineHeight: 1.7 }}>
+        <p style={{ color: '#9B94C4', fontSize: '0.9rem', lineHeight: 1.7 }}>
           The word is yours now.<br />
           But knowing a word and using it<br />
-          <span style={{ color: '#F0F0F8' }}>are two different things.</span>
+          <span style={{ color: '#EBE6F8' }}>are two different things.</span>
         </p>
-        <p style={{ color: '#5C5C7A', fontSize: '0.75rem', marginTop: '0.5rem' }}>
+        <p style={{ color: '#5C5878', fontSize: '0.75rem', marginTop: '0.5rem' }}>
           Your flashcard adjusts to right now —{' '}
           <span style={{ color: cfg.textColor }}>{cfg.label}</span>
         </p>
@@ -127,9 +127,9 @@ export default function SceneFlashcard({ onAdvance }: Props) {
             position: 'absolute',
             inset: 0,
             backfaceVisibility: 'hidden',
-            background: '#1E1F3A',
+            background: '#1A1830',
             borderRadius: 20,
-            border: '1px solid rgba(240,240,248,0.08)',
+            border: '1px solid rgba(235,230,248,0.08)',
             padding: '1.5rem',
             display: 'flex',
             flexDirection: 'column',
@@ -140,7 +140,7 @@ export default function SceneFlashcard({ onAdvance }: Props) {
               <div style={{
                 fontSize: '2rem',
                 fontWeight: 700,
-                color: '#F0F0F8',
+                color: '#EBE6F8',
                 letterSpacing: '-0.02em',
               }}>
                 recommend
@@ -148,18 +148,18 @@ export default function SceneFlashcard({ onAdvance }: Props) {
               <div style={{
                 width: '60%',
                 height: 1,
-                background: 'rgba(240,240,248,0.1)',
+                background: 'rgba(235,230,248,0.1)',
                 margin: '0.75rem auto',
               }} />
               <div style={{
                 fontSize: '0.8rem',
-                color: '#5C5C7A',
+                color: '#5C5878',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 gap: '4px',
               }}>
-                <span style={{ color: '#FF6B35', fontSize: '0.65rem' }}>⬡</span>
+                <span style={{ color: '#1AC8D8', fontSize: '0.65rem' }}>⬡</span>
                 TAP TO REVEAL
               </div>
             </div>
@@ -167,22 +167,22 @@ export default function SceneFlashcard({ onAdvance }: Props) {
               display: 'flex',
               justifyContent: 'space-between',
               alignItems: 'flex-end',
-              borderTop: '1px solid rgba(240,240,248,0.06)',
+              borderTop: '1px solid rgba(235,230,248,0.06)',
               paddingTop: '0.75rem',
             }}>
-              <div style={{ fontSize: '0.65rem', color: '#5C5C7A' }}>
+              <div style={{ fontSize: '0.65rem', color: '#5C5878' }}>
                 🔊 café · 📍 Ari
               </div>
               <div style={{
                 width: 40,
                 height: 28,
-                background: '#12132B',
+                background: '#13112A',
                 borderRadius: 4,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 fontSize: '0.6rem',
-                color: '#FF6B35',
+                color: '#1AC8D8',
               }}>
                 IMG
               </div>
@@ -195,7 +195,7 @@ export default function SceneFlashcard({ onAdvance }: Props) {
             inset: 0,
             backfaceVisibility: 'hidden',
             transform: 'rotateY(180deg)',
-            background: 'linear-gradient(135deg, #1E1F3A 0%, #2A1F3A 100%)',
+            background: 'linear-gradient(135deg, #1A1830 0%, #2A1F3A 100%)',
             borderRadius: 20,
             border: `1px solid ${cfg.textColor}33`,
             padding: '1.5rem',
@@ -215,13 +215,13 @@ export default function SceneFlashcard({ onAdvance }: Props) {
             }}>
               แนะนำ
             </div>
-            <div style={{ fontSize: '0.8rem', color: '#9B9BB4', lineHeight: 1.5 }}>
+            <div style={{ fontSize: '0.8rem', color: '#9B94C4', lineHeight: 1.5 }}>
               "To suggest something you think<br />someone will like"
             </div>
             <div style={{
               marginTop: '0.5rem',
               fontSize: '0.7rem',
-              color: '#2ECC71',
+              color: '#1AC8D8',
               display: 'flex',
               alignItems: 'center',
               gap: '4px',
@@ -238,7 +238,7 @@ export default function SceneFlashcard({ onAdvance }: Props) {
         textAlign: 'center',
         animation: 'fade-in 0.6s ease 0.8s both',
       }}>
-        <p style={{ color: '#5C5C7A', fontSize: '0.8rem' }}>Tap the card · auto-advances in 20s</p>
+        <p style={{ color: '#5C5878', fontSize: '0.8rem' }}>Tap the card · auto-advances in 20s</p>
       </div>
     </section>
   )

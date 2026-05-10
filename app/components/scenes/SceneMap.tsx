@@ -4,13 +4,13 @@ import { useState, useEffect } from 'react'
 interface Props { onAdvance: () => void }
 
 const pins = [
-  { id: 'ari', x: 38, y: 38, word: 'recommend', thai: 'แนะนำ', place: 'Ari BTS', first: true, color: '#FFD700' },
-  { id: 'asok', x: 55, y: 48, word: 'deadline', thai: 'กำหนดเวลา', place: 'Asok BTS', first: false, color: '#FF6B35' },
-  { id: 'silom', x: 48, y: 65, word: 'meeting', thai: 'การประชุม', place: 'Silom', first: false, color: '#FF6B35' },
-  { id: 'siam', x: 44, y: 52, word: 'available', thai: 'พร้อม', place: 'Siam BTS', first: false, color: '#FF6B35' },
-  { id: 'thonglor', x: 65, y: 45, word: 'postpone', thai: 'เลื่อน', place: 'Thonglor', first: false, color: '#FF6B35' },
-  { id: 'chatuchak', x: 42, y: 22, word: 'invoice', thai: 'ใบแจ้งหนี้', place: 'Chatuchak', first: false, color: '#FF6B35' },
-  { id: 'latphrao', x: 53, y: 30, word: 'colleague', thai: 'เพื่อนร่วมงาน', place: 'Lat Phrao', first: false, color: '#FF6B35' },
+  { id: 'ari', x: 38, y: 38, word: 'recommend', thai: 'แนะนำ', place: 'Ari BTS', first: true, color: '#C4BAE8' },
+  { id: 'asok', x: 55, y: 48, word: 'deadline', thai: 'กำหนดเวลา', place: 'Asok BTS', first: false, color: '#1AC8D8' },
+  { id: 'silom', x: 48, y: 65, word: 'meeting', thai: 'การประชุม', place: 'Silom', first: false, color: '#1AC8D8' },
+  { id: 'siam', x: 44, y: 52, word: 'available', thai: 'พร้อม', place: 'Siam BTS', first: false, color: '#1AC8D8' },
+  { id: 'thonglor', x: 65, y: 45, word: 'postpone', thai: 'เลื่อน', place: 'Thonglor', first: false, color: '#1AC8D8' },
+  { id: 'chatuchak', x: 42, y: 22, word: 'invoice', thai: 'ใบแจ้งหนี้', place: 'Chatuchak', first: false, color: '#1AC8D8' },
+  { id: 'latphrao', x: 53, y: 30, word: 'colleague', thai: 'เพื่อนร่วมงาน', place: 'Lat Phrao', first: false, color: '#1AC8D8' },
 ]
 
 export default function SceneMap({ onAdvance }: Props) {
@@ -47,16 +47,16 @@ export default function SceneMap({ onAdvance }: Props) {
         {/* Grid lines — stylized map */}
         <svg width="100%" height="100%" style={{ position: 'absolute', inset: 0, opacity: 0.12 }}>
           {Array.from({ length: 12 }, (_, i) => (
-            <line key={`h${i}`} x1="0" y1={`${(i + 1) * 8}%`} x2="100%" y2={`${(i + 1) * 8}%`} stroke="#1E1F3A" strokeWidth="1" />
+            <line key={`h${i}`} x1="0" y1={`${(i + 1) * 8}%`} x2="100%" y2={`${(i + 1) * 8}%`} stroke="#1A1830" strokeWidth="1" />
           ))}
           {Array.from({ length: 16 }, (_, i) => (
-            <line key={`v${i}`} x1={`${(i + 1) * 6}%`} y1="0" x2={`${(i + 1) * 6}%`} y2="100%" stroke="#1E1F3A" strokeWidth="1" />
+            <line key={`v${i}`} x1={`${(i + 1) * 6}%`} y1="0" x2={`${(i + 1) * 6}%`} y2="100%" stroke="#1A1830" strokeWidth="1" />
           ))}
           {/* BTS lines */}
-          <line x1="38%" y1="38%" x2="44%" y2="52%" stroke="#00E5FF" strokeWidth="2" opacity="0.3" />
-          <line x1="44%" y1="52%" x2="55%" y2="48%" stroke="#00E5FF" strokeWidth="2" opacity="0.3" />
-          <line x1="44%" y1="52%" x2="48%" y2="65%" stroke="#FFD700" strokeWidth="2" opacity="0.3" />
-          <line x1="42%" y1="22%" x2="53%" y2="30%" stroke="#8B5CF6" strokeWidth="2" opacity="0.3" />
+          <line x1="38%" y1="38%" x2="44%" y2="52%" stroke="#1AC8D8" strokeWidth="2" opacity="0.3" />
+          <line x1="44%" y1="52%" x2="55%" y2="48%" stroke="#1AC8D8" strokeWidth="2" opacity="0.3" />
+          <line x1="44%" y1="52%" x2="48%" y2="65%" stroke="#C4BAE8" strokeWidth="2" opacity="0.3" />
+          <line x1="42%" y1="22%" x2="53%" y2="30%" stroke="#7868AA" strokeWidth="2" opacity="0.3" />
         </svg>
 
         {/* Bangkok label */}
@@ -66,7 +66,7 @@ export default function SceneMap({ onAdvance }: Props) {
           top: '55%',
           transform: 'translate(-50%, -50%)',
           fontSize: '0.65rem',
-          color: '#1E1F3A',
+          color: '#1A1830',
           letterSpacing: '0.3em',
           textTransform: 'uppercase',
           fontWeight: 700,
@@ -128,9 +128,9 @@ export default function SceneMap({ onAdvance }: Props) {
               {(activePin === pin.id || pin.first) && (
                 <div style={{
                   fontSize: '0.6rem',
-                  color: pin.first ? '#FFD700' : '#F0F0F8',
+                  color: pin.first ? '#C4BAE8' : '#EBE6F8',
                   whiteSpace: 'nowrap',
-                  background: 'rgba(10,11,26,0.9)',
+                  background: 'rgba(13,13,26,0.9)',
                   border: `1px solid ${pin.color}44`,
                   borderRadius: 4,
                   padding: '1px 4px',
@@ -155,11 +155,11 @@ export default function SceneMap({ onAdvance }: Props) {
           animation: 'slide-up 0.25s ease both',
           zIndex: 10,
         }}>
-          <div style={{ fontSize: '0.65rem', color: '#FF6B35', marginBottom: '0.3rem' }}>
+          <div style={{ fontSize: '0.65rem', color: '#1AC8D8', marginBottom: '0.3rem' }}>
             📍 {active.place}
           </div>
-          <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#F0F0F8' }}>{active.word}</div>
-          <div className="thai" style={{ fontSize: '0.9rem', color: '#9B9BB4' }}>{active.thai}</div>
+          <div style={{ fontSize: '1.1rem', fontWeight: 700, color: '#EBE6F8' }}>{active.word}</div>
+          <div className="thai" style={{ fontSize: '0.9rem', color: '#9B94C4' }}>{active.thai}</div>
         </div>
       )}
 
@@ -173,14 +173,14 @@ export default function SceneMap({ onAdvance }: Props) {
           width: 'min(340px, 88vw)',
           textAlign: 'center',
           animation: 'fade-in 0.6s ease both',
-          background: 'rgba(8,9,16,0.85)',
+          background: 'rgba(10,10,20,0.85)',
           borderRadius: 12,
           padding: '1rem',
         }}>
-          <p style={{ fontSize: '0.85rem', color: '#F0F0F8', lineHeight: 1.7 }}>
+          <p style={{ fontSize: '0.85rem', color: '#EBE6F8', lineHeight: 1.7 }}>
             One word. Anchored in one moment.<br />
-            <span style={{ color: '#9B9BB4' }}>Now imagine every word you've ever needed —</span><br />
-            <span style={{ color: '#FF6B35' }}>each one pinned to a place you've been.</span>
+            <span style={{ color: '#9B94C4' }}>Now imagine every word you've ever needed —</span><br />
+            <span style={{ color: '#1AC8D8' }}>each one pinned to a place you've been.</span>
           </p>
         </div>
       )}
@@ -194,14 +194,14 @@ export default function SceneMap({ onAdvance }: Props) {
         textAlign: 'center',
         animation: 'fade-in 0.6s ease 1s both',
       }}>
-        <p style={{ fontSize: '0.75rem', color: '#5C5C7A', marginBottom: '0.75rem' }}>
+        <p style={{ fontSize: '0.75rem', color: '#5C5878', marginBottom: '0.75rem' }}>
           TAP any pin to explore
         </p>
         <button
           onClick={onAdvance}
           style={{
             background: 'var(--color-accent-primary)',
-            color: '#0A0B1A',
+            color: '#0D0D1A',
             border: 'none',
             borderRadius: 999,
             padding: '0.75rem 2rem',

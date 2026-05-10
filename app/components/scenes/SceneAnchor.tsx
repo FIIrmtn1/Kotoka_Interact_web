@@ -8,7 +8,7 @@ const rings = [
     id: 'photo',
     emoji: '📷',
     label: 'Visual',
-    color: '#FF6B35',
+    color: '#1AC8D8',
     orbitR: 110,
     speed: 18,
     expandTitle: 'VISUAL RING',
@@ -18,7 +18,7 @@ const rings = [
     id: 'audio',
     emoji: '🔊',
     label: 'Auditory',
-    color: '#00E5FF',
+    color: '#1AC8D8',
     orbitR: 150,
     speed: 24,
     expandTitle: 'AUDITORY RING',
@@ -28,7 +28,7 @@ const rings = [
     id: 'weather',
     emoji: '🌡',
     label: 'Atmospheric',
-    color: '#FFD700',
+    color: '#C4BAE8',
     orbitR: 190,
     speed: 30,
     expandTitle: 'ATMOSPHERIC RING',
@@ -38,7 +38,7 @@ const rings = [
     id: 'location',
     emoji: '📍',
     label: 'Spatial',
-    color: '#8B5CF6',
+    color: '#7868AA',
     orbitR: 230,
     speed: 38,
     expandTitle: 'SPATIAL RING',
@@ -60,7 +60,7 @@ export default function SceneAnchor({ onAdvance }: Props) {
 
   return (
     <section className="scene" style={{
-      background: 'radial-gradient(ellipse 80% 70% at 50% 50%, #0D0E22 0%, #0A0B1A 100%)',
+      background: 'radial-gradient(ellipse 80% 70% at 50% 50%, #0D0E22 0%, #0D0D1A 100%)',
       userSelect: 'none',
     }}>
       {/* Starfield */}
@@ -72,7 +72,7 @@ export default function SceneAnchor({ onAdvance }: Props) {
           width: i % 5 === 0 ? 2 : 1,
           height: i % 5 === 0 ? 2 : 1,
           borderRadius: '50%',
-          background: '#F0F0F8',
+          background: '#EBE6F8',
           opacity: 0.1 + (i % 4) * 0.08,
         }} />
       ))}
@@ -150,15 +150,15 @@ export default function SceneAnchor({ onAdvance }: Props) {
           <div style={{
             fontSize: '1.5rem',
             fontWeight: 700,
-            color: '#FFD700',
-            textShadow: '0 0 30px rgba(255,215,0,0.6)',
+            color: '#C4BAE8',
+            textShadow: '0 0 30px rgba(196,186,232,0.6)',
             letterSpacing: '-0.02em',
           }}>
             recommend
           </div>
           <div className="thai" style={{
             fontSize: '1rem',
-            color: '#9B9BB4',
+            color: '#9B94C4',
             marginTop: '0.2rem',
           }}>
             แนะนำ
@@ -168,7 +168,7 @@ export default function SceneAnchor({ onAdvance }: Props) {
             position: 'absolute',
             inset: -12,
             borderRadius: '50%',
-            border: '1px solid rgba(255,215,0,0.3)',
+            border: '1px solid rgba(196,186,232,0.3)',
             animation: 'pulse-ring 2s ease-out infinite',
           }} />
         </div>
@@ -222,7 +222,7 @@ export default function SceneAnchor({ onAdvance }: Props) {
             </div>
             <p style={{
               fontSize: '0.85rem',
-              color: '#9B9BB4',
+              color: '#9B94C4',
               lineHeight: 1.6,
               whiteSpace: 'pre-line',
             }}>
@@ -242,11 +242,11 @@ export default function SceneAnchor({ onAdvance }: Props) {
         width: 'min(340px, 90vw)',
         animation: 'fade-in 0.8s ease 0.5s both',
       }}>
-        <p style={{ fontSize: '0.85rem', color: '#9B9BB4', lineHeight: 1.7 }}>
+        <p style={{ fontSize: '0.85rem', color: '#9B94C4', lineHeight: 1.7 }}>
           Your phone didn't just capture a word.<br />
-          <span style={{ color: '#F0F0F8' }}>It captured the moment the word lived in.</span>
+          <span style={{ color: '#EBE6F8' }}>It captured the moment the word lived in.</span>
         </p>
-        <p style={{ fontSize: '0.7rem', color: '#5C5C7A', marginTop: '0.5rem' }}>
+        <p style={{ fontSize: '0.7rem', color: '#5C5878', marginTop: '0.5rem' }}>
           TAP each ring to explore
         </p>
       </div>
@@ -259,8 +259,8 @@ export default function SceneAnchor({ onAdvance }: Props) {
           left: '50%',
           transform: 'translateX(-50%)',
           background: 'transparent',
-          border: '1px solid rgba(240,240,248,0.15)',
-          color: '#9B9BB4',
+          border: '1px solid rgba(235,230,248,0.15)',
+          color: '#9B94C4',
           borderRadius: 999,
           padding: '0.6rem 1.5rem',
           fontSize: '0.8rem',

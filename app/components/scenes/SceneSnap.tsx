@@ -46,7 +46,7 @@ export default function SceneSnap({ onAdvance }: Props) {
         maxWidth: 380,
         aspectRatio: '9/16',
         maxHeight: '80dvh',
-        border: '1px solid rgba(0,229,255,0.3)',
+        border: '1px solid rgba(26,200,216,0.3)',
         borderRadius: 8,
         overflow: 'hidden',
         display: 'flex',
@@ -67,7 +67,7 @@ export default function SceneSnap({ onAdvance }: Props) {
           position: 'relative',
           zIndex: 2,
           background: 'rgba(20,12,6,0.85)',
-          border: snapped ? '2px solid #2ECC71' : '2px solid rgba(0,229,255,0.6)',
+          border: snapped ? '2px solid #1AC8D8' : '2px solid rgba(26,200,216,0.6)',
           borderRadius: 8,
           padding: '1.2rem 1.8rem',
           textAlign: 'center',
@@ -76,7 +76,7 @@ export default function SceneSnap({ onAdvance }: Props) {
         }}>
           <div style={{
             fontSize: '0.65rem',
-            color: '#FF6B35',
+            color: '#1AC8D8',
             letterSpacing: '0.15em',
             textTransform: 'uppercase',
             marginBottom: '0.4rem',
@@ -86,14 +86,14 @@ export default function SceneSnap({ onAdvance }: Props) {
           <div style={{
             fontSize: '1.4rem',
             fontWeight: 700,
-            color: '#F0F0F8',
+            color: '#EBE6F8',
             letterSpacing: '-0.01em',
           }}>
             TODAY'S RECOMMEND
           </div>
           <div className="thai" style={{
             fontSize: '1rem',
-            color: '#9B9BB4',
+            color: '#9B94C4',
             marginTop: '0.3rem',
           }}>
             แนะนำของวันนี้
@@ -101,7 +101,7 @@ export default function SceneSnap({ onAdvance }: Props) {
           <div style={{
             marginTop: '0.6rem',
             fontSize: '0.75rem',
-            color: '#5C5C7A',
+            color: '#5C5878',
           }}>
             Shizuoka Matcha Latte ¥380
           </div>
@@ -109,10 +109,10 @@ export default function SceneSnap({ onAdvance }: Props) {
 
         {/* Corner brackets */}
         {[
-          { top: 8, left: 8, borderTop: '2px solid #00E5FF', borderLeft: '2px solid #00E5FF' },
-          { top: 8, right: 8, borderTop: '2px solid #00E5FF', borderRight: '2px solid #00E5FF' },
-          { bottom: 8, left: 8, borderBottom: '2px solid #00E5FF', borderLeft: '2px solid #00E5FF' },
-          { bottom: 8, right: 8, borderBottom: '2px solid #00E5FF', borderRight: '2px solid #00E5FF' },
+          { top: 8, left: 8, borderTop: '2px solid #1AC8D8', borderLeft: '2px solid #1AC8D8' },
+          { top: 8, right: 8, borderTop: '2px solid #1AC8D8', borderRight: '2px solid #1AC8D8' },
+          { bottom: 8, left: 8, borderBottom: '2px solid #1AC8D8', borderLeft: '2px solid #1AC8D8' },
+          { bottom: 8, right: 8, borderBottom: '2px solid #1AC8D8', borderRight: '2px solid #1AC8D8' },
         ].map((s, i) => (
           <div key={i} style={{
             position: 'absolute',
@@ -127,20 +127,20 @@ export default function SceneSnap({ onAdvance }: Props) {
           <div key={i} style={{
             position: 'absolute',
             ...tag.pos,
-            background: 'rgba(10,11,26,0.92)',
-            border: '1px solid rgba(0,229,255,0.3)',
+            background: 'rgba(13,13,26,0.92)',
+            border: '1px solid rgba(26,200,216,0.3)',
             borderRadius: 6,
             padding: '0.3rem 0.5rem',
             fontSize: '0.7rem',
-            color: '#00E5FF',
+            color: '#1AC8D8',
             animation: `tag-fly-in 0.4s var(--ease-out-expo) ${tag.delay}s both`,
             ['--from-pos' as string]: i < 2 ? 'translateX(-40px)' : 'translateX(40px)',
             whiteSpace: 'nowrap',
           } as React.CSSProperties}>
             <span>{tag.emoji}</span>{' '}
-            <strong style={{ color: '#F0F0F8' }}>{tag.label}</strong>
+            <strong style={{ color: '#EBE6F8' }}>{tag.label}</strong>
             <br />
-            <span style={{ color: '#5C5C7A', fontSize: '0.6rem' }}>{tag.sub}</span>
+            <span style={{ color: '#5C5878', fontSize: '0.6rem' }}>{tag.sub}</span>
           </div>
         ))}
 
@@ -151,12 +151,12 @@ export default function SceneSnap({ onAdvance }: Props) {
             bottom: 0,
             left: 0,
             right: 0,
-            background: 'linear-gradient(0deg, rgba(46,204,113,0.15) 0%, transparent 100%)',
+            background: 'linear-gradient(0deg, rgba(26,200,216,0.15) 0%, transparent 100%)',
             padding: '0.75rem',
             textAlign: 'center',
             animation: 'slide-up 0.4s ease both',
           }}>
-            <span style={{ color: '#2ECC71', fontSize: '0.8rem', fontWeight: 600 }}>
+            <span style={{ color: '#1AC8D8', fontSize: '0.8rem', fontWeight: 600 }}>
               ✓ Memory Object created
             </span>
           </div>
@@ -177,7 +177,7 @@ export default function SceneSnap({ onAdvance }: Props) {
             height: 72,
             borderRadius: '50%',
             background: 'transparent',
-            border: '3px solid #FF4B4B',
+            border: '3px solid #C4BAE8',
             cursor: 'pointer',
             display: 'flex',
             alignItems: 'center',
@@ -191,8 +191,8 @@ export default function SceneSnap({ onAdvance }: Props) {
             width: 52,
             height: 52,
             borderRadius: '50%',
-            background: '#FF4B4B',
-            boxShadow: '0 0 20px rgba(255,75,75,0.6)',
+            background: '#C4BAE8',
+            boxShadow: '0 0 20px rgba(196,186,232,0.6)',
           }} />
         </button>
       )}
@@ -205,7 +205,7 @@ export default function SceneSnap({ onAdvance }: Props) {
           left: '50%',
           transform: 'translateX(-50%)',
           fontSize: '0.75rem',
-          color: '#9B9BB4',
+          color: '#9B94C4',
           letterSpacing: '0.1em',
           whiteSpace: 'nowrap',
         }}>

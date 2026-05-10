@@ -24,7 +24,7 @@ export default function SceneArrival({ onAdvance }: Props) {
     x: Math.random() * 100,
     y: Math.random() * 100,
     size: Math.random() * 4 + 2,
-    color: i % 3 === 0 ? '#FF6B35' : i % 3 === 1 ? '#00E5FF' : '#8B5CF6',
+    color: i % 3 === 0 ? '#1AC8D8' : i % 3 === 1 ? '#1AC8D8' : '#7868AA',
     delay: Math.random() * 3,
     dur: Math.random() * 4 + 3,
     dx: (Math.random() - 0.5) * 60,
@@ -34,7 +34,7 @@ export default function SceneArrival({ onAdvance }: Props) {
   return (
     <section
       className="scene"
-      style={{ background: '#0A0B1A', cursor: 'pointer' }}
+      style={{ background: '#0D0D1A', cursor: 'pointer' }}
       onClick={advance}
       aria-label="Kotoka — tap to begin"
     >
@@ -62,7 +62,7 @@ export default function SceneArrival({ onAdvance }: Props) {
       <div style={{
         position: 'absolute',
         inset: 0,
-        background: 'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(255,107,53,0.07) 0%, transparent 70%)',
+        background: 'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(26,200,216,0.07) 0%, transparent 70%)',
         pointerEvents: 'none',
       }} />
 
@@ -80,16 +80,16 @@ export default function SceneArrival({ onAdvance }: Props) {
           fontSize: 'clamp(3rem, 12vw, 8rem)',
           fontWeight: 700,
           letterSpacing: '-0.03em',
-          color: '#F0F0F8',
+          color: '#EBE6F8',
           lineHeight: 1,
         }}>
-          K<span style={{ color: '#FF6B35' }}>O</span>T<span style={{ color: '#00E5FF' }}>O</span>KA
+          K<span style={{ color: '#1AC8D8' }}>O</span>T<span style={{ color: '#1AC8D8' }}>O</span>KA
         </h1>
         <p
           className="thai"
           style={{
             fontSize: 'clamp(1.2rem, 4vw, 2.2rem)',
-            color: '#9B9BB4',
+            color: '#9B94C4',
             marginTop: '0.5rem',
             animation: 'assemble 1s var(--ease-out-expo) 0.7s both',
           }}
@@ -98,7 +98,7 @@ export default function SceneArrival({ onAdvance }: Props) {
         </p>
         <p style={{
           fontSize: '0.85rem',
-          color: '#5C5C7A',
+          color: '#5C5878',
           marginTop: '1.5rem',
           letterSpacing: '0.15em',
           textTransform: 'uppercase',
@@ -129,12 +129,12 @@ export default function SceneArrival({ onAdvance }: Props) {
               width: '4px',
               height: '4px',
               borderRadius: '50%',
-              background: '#5C5C7A',
+              background: '#5C5878',
               animation: `glow-pulse 1.5s ease ${i * 0.3}s infinite`,
             }} />
           ))}
         </div>
-        <span style={{ fontSize: '0.75rem', color: '#5C5C7A', letterSpacing: '0.1em' }}>
+        <span style={{ fontSize: '0.75rem', color: '#5C5878', letterSpacing: '0.1em' }}>
           TAP TO BEGIN
         </span>
       </div>

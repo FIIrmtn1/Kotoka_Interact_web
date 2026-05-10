@@ -60,7 +60,7 @@ export default function Home() {
     <main style={{
       position: 'fixed',
       inset: 0,
-      background: '#0A0B1A',
+      background: '#0D0D1A',
       overflow: 'hidden',
       display: 'flex',
       alignItems: 'center',
@@ -109,7 +109,7 @@ export default function Home() {
             gap: '6px',
             zIndex: 100,
             padding: '6px 12px',
-            background: 'rgba(10,11,26,0.5)',
+            background: 'rgba(13,13,26,0.5)',
             borderRadius: 999,
             backdropFilter: 'blur(8px)',
           }}
@@ -124,10 +124,10 @@ export default function Home() {
                 height: 6,
                 borderRadius: 999,
                 background: i === scene
-                  ? '#FF6B35'
+                  ? '#1AC8D8'
                   : i < scene
-                    ? 'rgba(255,107,53,0.4)'
-                    : 'rgba(240,240,248,0.15)',
+                    ? 'rgba(26,200,216,0.4)'
+                    : 'rgba(235,230,248,0.15)',
                 border: 'none',
                 cursor: 'pointer',
                 padding: 0,
@@ -145,7 +145,7 @@ export default function Home() {
           top: '1.1rem',
           right: '1.25rem',
           fontSize: '0.6rem',
-          color: 'rgba(240,240,248,0.25)',
+          color: 'rgba(235,230,248,0.25)',
           letterSpacing: '0.08em',
           textTransform: 'uppercase',
           zIndex: 100,
@@ -160,7 +160,7 @@ export default function Home() {
       <div style={{
         position: 'fixed',
         inset: 0,
-        background: 'radial-gradient(ellipse 60% 40% at 50% 100%, rgba(255,107,53,0.04) 0%, transparent 70%)',
+        background: 'radial-gradient(ellipse 60% 40% at 50% 100%, rgba(26,200,216,0.04) 0%, transparent 70%)',
         pointerEvents: 'none',
         zIndex: 0,
       }} />

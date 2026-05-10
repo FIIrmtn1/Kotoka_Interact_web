@@ -26,14 +26,14 @@ export default function SceneFreeze({ onAdvance }: Props) {
 
   return (
     <section className="scene" style={{
-      background: 'linear-gradient(180deg, #0E0F20 0%, #12132B 100%)',
+      background: 'linear-gradient(180deg, #0E0F20 0%, #13112A 100%)',
       padding: '2rem',
     }}>
       {/* Ambient desk layer */}
       <div style={{
         position: 'absolute',
         inset: 0,
-        background: 'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(255,107,53,0.08) 0%, transparent 60%)',
+        background: 'radial-gradient(ellipse 80% 60% at 50% 100%, rgba(26,200,216,0.08) 0%, transparent 60%)',
         pointerEvents: 'none',
       }} />
 
@@ -51,7 +51,7 @@ export default function SceneFreeze({ onAdvance }: Props) {
           {words.map((line, i) => (
             <p key={i} style={{
               fontSize: i === 2 ? '1rem' : '1.1rem',
-              color: i === 2 ? '#FF6B35' : '#9B9BB4',
+              color: i === 2 ? '#1AC8D8' : '#9B94C4',
               fontStyle: i === 2 ? 'italic' : 'normal',
               opacity: visibleLines > i ? 1 : 0,
               transform: visibleLines > i ? 'translateY(0)' : 'translateY(12px)',
@@ -71,10 +71,10 @@ export default function SceneFreeze({ onAdvance }: Props) {
           }}>
             <div style={{
               width: 240,
-              background: '#1E1F3A',
+              background: '#1A1830',
               borderRadius: 24,
               padding: '1rem',
-              border: '1px solid rgba(240,240,248,0.08)',
+              border: '1px solid rgba(235,230,248,0.08)',
               animation: frozen ? 'freeze-pulse 1.5s ease-in-out infinite' : 'none',
             }}>
               {/* Chat app header */}
@@ -84,14 +84,14 @@ export default function SceneFreeze({ onAdvance }: Props) {
                 gap: '8px',
                 marginBottom: '0.75rem',
                 paddingBottom: '0.75rem',
-                borderBottom: '1px solid rgba(240,240,248,0.06)',
+                borderBottom: '1px solid rgba(235,230,248,0.06)',
               }}>
                 <div style={{ width: 28, height: 28, borderRadius: '50%', background: '#2E2F4A' }} />
                 <div>
-                  <div style={{ fontSize: '0.75rem', color: '#F0F0F8', fontWeight: 600 }}>Alex (colleague)</div>
+                  <div style={{ fontSize: '0.75rem', color: '#EBE6F8', fontWeight: 600 }}>Alex (colleague)</div>
                   <div style={{ fontSize: '0.65rem', color: '#4ECDC4' }}>● Online</div>
                 </div>
-                <div style={{ marginLeft: 'auto', fontSize: '0.7rem', color: '#5C5C7A' }}>
+                <div style={{ marginLeft: 'auto', fontSize: '0.7rem', color: '#5C5878' }}>
                   {frozen ? '00:23 ●' : '00:22'}
                 </div>
               </div>
@@ -102,7 +102,7 @@ export default function SceneFreeze({ onAdvance }: Props) {
                 borderRadius: '12px 12px 12px 4px',
                 padding: '0.6rem 0.8rem',
                 fontSize: '0.8rem',
-                color: '#9B9BB4',
+                color: '#9B94C4',
                 marginBottom: '0.5rem',
               }}>
                 Can you recommend something here?
@@ -110,11 +110,11 @@ export default function SceneFreeze({ onAdvance }: Props) {
 
               {/* Reply input — frozen */}
               <div style={{
-                background: '#12132B',
+                background: '#13112A',
                 borderRadius: 8,
                 padding: '0.5rem 0.75rem',
                 fontSize: '0.85rem',
-                color: frozen ? 'transparent' : '#F0F0F8',
+                color: frozen ? 'transparent' : '#EBE6F8',
                 position: 'relative',
                 minHeight: 36,
                 display: 'flex',
@@ -126,12 +126,12 @@ export default function SceneFreeze({ onAdvance }: Props) {
                     alignItems: 'center',
                     gap: '2px',
                   }}>
-                    <span style={{ color: '#9B9BB4' }}>recom </span>
+                    <span style={{ color: '#9B94C4' }}>recom </span>
                     <span style={{
                       display: 'inline-block',
                       width: 60,
                       height: '1em',
-                      background: 'rgba(255,75,75,0.4)',
+                      background: 'rgba(196,186,232,0.4)',
                       borderRadius: 2,
                       filter: frozen ? 'blur(1px)' : 'none',
                       verticalAlign: 'middle',
@@ -140,14 +140,14 @@ export default function SceneFreeze({ onAdvance }: Props) {
                       display: 'inline-block',
                       width: 2,
                       height: '1.1em',
-                      background: '#FF4B4B',
+                      background: '#C4BAE8',
                       marginLeft: 2,
                       animation: 'cursor-blink 0.8s step-end 3, none',
                       verticalAlign: 'middle',
                     }} />
                   </span>
                 ) : (
-                  <span style={{ color: '#5C5C7A' }}>Reply...</span>
+                  <span style={{ color: '#5C5878' }}>Reply...</span>
                 )}
               </div>
             </div>
@@ -160,14 +160,14 @@ export default function SceneFreeze({ onAdvance }: Props) {
             textAlign: 'center',
             animation: 'fade-in 0.8s ease both',
           }}>
-            <p style={{ color: '#9B9BB4', fontSize: '0.95rem', marginBottom: '1.2rem' }}>
+            <p style={{ color: '#9B94C4', fontSize: '0.95rem', marginBottom: '1.2rem' }}>
               What if your phone could help differently?
             </p>
             <button
               onClick={onAdvance}
               style={{
                 background: 'var(--color-accent-primary)',
-                color: '#0A0B1A',
+                color: '#0D0D1A',
                 border: 'none',
                 borderRadius: 999,
                 padding: '0.75rem 2rem',
